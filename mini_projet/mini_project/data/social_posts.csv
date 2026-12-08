@@ -1,0 +1,101 @@
+post_id,platform,post_type,posted_at,caption,likes,comments,shares
+POST001,LinkedIn,Image,2026-04-20 21:30:00,What is one lesson you wish you had learned earlier in your career? #CareerAdvice #Discussion,85,7,1
+POST002,X,Text,2026-02-19 17:00:00,Curiosity starts better conversations. What are you exploring? #Explore,530,55,17
+POST003,Instagram,Carousel,2026-09-21 15:00:00,Behind the scenes of our latest project. Which part do you like most? #BTS #Creative,1661,90,38
+POST004,Instagram,Text,2026-02-07 09:45:00,Behind the scenes of our latest project. Which part do you like most? #BTS #Creative,931,78,72
+POST005,X,Video,2026-02-09 21:15:00,What's one tool you can't work without? #Question,757,69,39
+POST006,X,Text,2026-08-15 08:45:00,"Build in public, learn in public. #Making #Growth",93,5,6
+POST007,X,Text,2026-01-10 15:15:00,What's one tool you can't work without? #Question,507,53,34
+POST008,Instagram,Image,2026-04-30 18:15:00,A little inspiration for your day ✨ Save this for later! #Motivation #DailyIdeas,686,67,43
+POST009,Instagram,Video,2026-11-20 17:45:00,"Weekend recap: learning, creating, and growing together. #WeekendVibes #Learning",856,53,36
+POST010,LinkedIn,Text,2026-07-12 13:00:00,Curiosity is a valuable professional habit. Which topic are you exploring lately? #ContinuousLearning #Ideas,295,5,22
+POST011,X,Video,2026-10-20 08:15:00,"Build in public, learn in public. #Making #Growth",527,48,27
+POST012,Instagram,Image,2026-09-23 20:15:00,"Small steps, big progress! What are you working on this week? #Growth #Community",812,25,26
+POST013,Instagram,Text,2026-11-03 19:15:00,"Weekend recap: learning, creating, and growing together. #WeekendVibes #Learning",213,5,10
+POST014,X,Video,2026-10-10 19:15:00,Learn. Test. Improve. Repeat. #Progress #Learning,125,2,7
+POST015,X,Video,2026-05-16 09:00:00,Learn. Test. Improve. Repeat. #Progress #Learning,279,20,18
+POST016,LinkedIn,Carousel,2026-05-10 12:00:00,Teamwork turns good ideas into meaningful outcomes. What makes collaboration effective? #Teamwork #Leadership,461,8,14
+POST017,LinkedIn,Image,2026-11-05 10:30:00,🎯👏✨,67,3,4
+POST018,Instagram,Carousel,2026-08-18 13:30:00,A little inspiration for your day ✨ Save this for later! #Motivation #DailyIdeas,922,34,51
+POST019,Instagram,Text,2026-09-24 08:15:00,A little inspiration for your day ✨ Save this for later! #Motivation #DailyIdeas,768,73,41
+POST020,LinkedIn,Image,2026-02-08 21:30:00,"A practical lesson from our latest project: start with the problem, then test the solution. #Innovation #Work",174,16,2
+POST021,X,Text,2026-01-30 20:00:00,Learn. Test. Improve. Repeat. #Progress #Learning,211,12,4
+POST022,LinkedIn,Carousel,2026-03-24 14:30:00,"A practical lesson from our latest project: start with the problem, then test the solution. #Innovation #Work",138,6,10
+POST023,X,Video,2026-03-31 09:45:00,Learn. Test. Improve. Repeat. #Progress #Learning,439,33,27
+POST024,LinkedIn,Video,2026-03-09 16:15:00,Curiosity is a valuable professional habit. Which topic are you exploring lately? #ContinuousLearning #Ideas,880,71,21
+POST025,LinkedIn,Text,2026-03-12 12:15:00,"A useful reminder: measure progress, learn from feedback, and improve. #Productivity #Growth",117,10,3
+POST026,X,Video,2026-04-18 13:30:00,What's one tool you can't work without? #Question,1049,103,43
+POST027,Instagram,Video,2026-06-26 18:45:00,"Small steps, big progress! What are you working on this week? #Growth #Community",1014,26,48
+POST028,LinkedIn,Video,2026-01-11 13:45:00,Behind every result is a process worth understanding. #ProjectManagement #Insights,524,51,7
+POST029,LinkedIn,Text,2026-08-26 11:00:00,Curiosity is a valuable professional habit. Which topic are you exploring lately? #ContinuousLearning #Ideas,0,0,0
+POST030,LinkedIn,Image,2026-08-06 08:00:00,"A useful reminder: measure progress, learn from feedback, and improve. #Productivity #Growth",172,17,1
+POST031,Instagram,Text,2026-01-19 17:00:00,Behind the scenes of our latest project. Which part do you like most? #BTS #Creative,1331,84,87
+POST032,LinkedIn,Image,2026-09-27 14:45:00,Behind every result is a process worth understanding. #ProjectManagement #Insights,412,29,32
+POST033,X,Image,2026-05-16 08:45:00,What's one tool you can't work without? #Question,78,3,4
+POST034,Instagram,Image,2026-08-31 13:30:00,"Small steps, big progress! What are you working on this week? #Growth #Community",124,12,5
+POST035,LinkedIn,Carousel,2026-08-07 17:00:00,"A practical lesson from our latest project: start with the problem, then test the solution. #Innovation #Work",927,94,20
+POST036,X,Carousel,2026-09-29 19:00:00,A small change can make a big difference. Agree? #DailyThoughts,279,19,13
+POST037,LinkedIn,Text,2026-11-21 15:00:00,What is one lesson you wish you had learned earlier in your career? #CareerAdvice #Discussion,443,37,15
+POST038,X,Image,2026-03-10 14:00:00,Curiosity starts better conversations. What are you exploring? #Explore,439,36,16
+POST039,LinkedIn,Carousel,2026-01-12 18:00:00,"A practical lesson from our latest project: start with the problem, then test the solution. #Innovation #Work",82,4,3
+POST040,X,Video,2026-10-17 10:00:00,A small change can make a big difference. Agree? #DailyThoughts,966,92,11
+POST041,X,Text,2026-07-09 12:15:00,"Build in public, learn in public. #Making #Growth",32,3,1
+POST042,LinkedIn,Text,2026-09-22 17:00:00,"A useful reminder: measure progress, learn from feedback, and improve. #Productivity #Growth",375,15,12
+POST043,LinkedIn,Carousel,2026-04-24 14:00:00,"A useful reminder: measure progress, learn from feedback, and improve. #Productivity #Growth",296,5,15
+POST044,X,Text,2026-04-16 13:00:00,Learn. Test. Improve. Repeat. #Progress #Learning,98,9,6
+POST045,X,Text,2026-06-30 09:45:00,Learn. Test. Improve. Repeat. #Progress #Learning,309,22,20
+POST046,LinkedIn,Video,2026-06-25 11:15:00,Teamwork turns good ideas into meaningful outcomes. What makes collaboration effective? #Teamwork #Leadership,344,12,13
+POST047,Instagram,Video,2026-10-23 19:00:00,The details make the difference. Double tap if you agree! #Design #Quality,366,18,14
+POST048,LinkedIn,Text,2026-10-18 17:00:00,Curiosity is a valuable professional habit. Which topic are you exploring lately? #ContinuousLearning #Ideas,562,42,42
+POST049,Instagram,Image,2026-02-26 19:15:00,"Small steps, big progress! What are you working on this week? #Growth #Community",960,27,57
+POST050,LinkedIn,Text,2026-01-30 18:30:00,Behind every result is a process worth understanding. #ProjectManagement #Insights,155,16,2
+POST051,Instagram,Video,2026-06-21 13:15:00,Behind the scenes of our latest project. Which part do you like most? #BTS #Creative,719,15,31
+POST052,Instagram,Image,2026-10-16 17:15:00,"Weekend recap: learning, creating, and growing together. #WeekendVibes #Learning",1119,78,40
+POST053,LinkedIn,Text,2026-07-25 21:15:00,Teamwork turns good ideas into meaningful outcomes. What makes collaboration effective? #Teamwork #Leadership,533,24,7
+POST054,Instagram,Video,2026-04-04 15:30:00,"New ideas, fresh energy. Tell us your favourite in the comments! #Ideas #Connect",1588,103,74
+POST055,LinkedIn,Image,2026-04-12 09:00:00,"A useful reminder: measure progress, learn from feedback, and improve. #Productivity #Growth",504,33,6
+POST056,X,Video,2026-02-28 08:00:00,Curiosity starts better conversations. What are you exploring? #Explore,493,15,32
+POST057,LinkedIn,Image,2026-11-03 11:30:00,Behind every result is a process worth understanding. #ProjectManagement #Insights,152,10,3
+POST058,LinkedIn,Text,2026-11-12 17:00:00,Curiosity is a valuable professional habit. Which topic are you exploring lately? #ContinuousLearning #Ideas,240,24,8
+POST059,LinkedIn,Text,2026-11-10 11:15:00,Behind every result is a process worth understanding. #ProjectManagement #Insights,545,30,34
+POST060,Instagram,Image,2026-01-27 11:00:00,"Weekend recap: learning, creating, and growing together. #WeekendVibes #Learning",622,20,44
+POST061,Instagram,Image,2026-01-13 11:45:00,A moment worth sharing 😊 What should we explore next? #Moments #Community,1401,66,50
+POST062,Instagram,Image,2026-02-11 16:30:00,"Weekend recap: learning, creating, and growing together. #WeekendVibes #Learning",304,22,3
+POST063,X,Carousel,2026-05-21 12:15:00,🌱💪,173,4,4
+POST064,X,Carousel,2026-02-05 08:30:00,What's one tool you can't work without? #Question,391,42,4
+POST065,Instagram,Text,2026-08-30 13:00:00,"Weekend recap: learning, creating, and growing together. #WeekendVibes #Learning",1463,157,95
+POST066,X,Carousel,2026-11-27 14:15:00,Simple reminder: consistency beats waiting for perfect. #Motivation,454,15,21
+POST067,LinkedIn,Video,2026-01-10 10:45:00,Sharing a small milestone and the lessons behind it. What has your experience been? #Career #Development,538,24,5
+POST068,Instagram,Text,2026-07-17 13:00:00,Behind the scenes of our latest project. Which part do you like most? #BTS #Creative,1231,99,81
+POST069,X,Video,2026-02-04 20:45:00,Simple reminder: consistency beats waiting for perfect. #Motivation,443,37,19
+POST070,X,Carousel,2026-10-19 20:45:00,A small change can make a big difference. Agree? #DailyThoughts,446,29,17
+POST071,X,Video,2026-08-06 18:15:00,"Fresh week, fresh perspective. Let's make it count! #Monday",733,71,56
+POST072,Instagram,Carousel,2026-04-03 14:00:00,One simple tip that can make your day easier. Try it and let us know! #Tips #Lifestyle,1430,90,75
+POST073,X,Video,2026-03-10 12:45:00,"Build in public, learn in public. #Making #Growth",484,10,38
+POST074,LinkedIn,Image,2026-07-28 17:15:00,Teamwork turns good ideas into meaningful outcomes. What makes collaboration effective? #Teamwork #Leadership,1019,81,36
+POST075,Instagram,Carousel,2026-11-04 11:15:00,The details make the difference. Double tap if you agree! #Design #Quality,2048,84,152
+POST076,LinkedIn,Carousel,2026-06-15 20:00:00,Teamwork turns good ideas into meaningful outcomes. What makes collaboration effective? #Teamwork #Leadership,617,58,18
+POST077,LinkedIn,Carousel,2026-08-30 13:45:00,Curiosity is a valuable professional habit. Which topic are you exploring lately? #ContinuousLearning #Ideas,469,13,33
+POST078,LinkedIn,Video,2026-04-23 18:15:00,"A useful reminder: measure progress, learn from feedback, and improve. #Productivity #Growth",0,0,0
+POST079,X,Video,2026-01-30 16:15:00,"Build in public, learn in public. #Making #Growth",69,7,2
+POST080,Instagram,Text,2026-10-03 17:45:00,Behind the scenes of our latest project. Which part do you like most? #BTS #Creative,360,30,12
+POST081,LinkedIn,Video,2026-05-08 09:45:00,Sharing a small milestone and the lessons behind it. What has your experience been? #Career #Development,312,14,6
+POST082,LinkedIn,Carousel,2026-11-26 13:45:00,What is one lesson you wish you had learned earlier in your career? #CareerAdvice #Discussion,866,74,45
+POST083,Instagram,Carousel,2026-11-08 18:30:00,"Small steps, big progress! What are you working on this week? #Growth #Community",1314,108,91
+POST084,Instagram,Text,2026-07-18 09:00:00,"New ideas, fresh energy. Tell us your favourite in the comments! #Ideas #Connect",305,27,6
+POST085,Instagram,Text,2026-03-03 13:15:00,Behind the scenes of our latest project. Which part do you like most? #BTS #Creative,1309,47,88
+POST086,Instagram,Image,2026-06-18 13:45:00,A moment worth sharing 😊 What should we explore next? #Moments #Community,1274,52,88
+POST087,X,Video,2026-03-02 09:15:00,Good ideas grow when we share them. What's on your mind today? #Ideas,154,3,8
+POST088,Instagram,Carousel,2026-01-04 11:15:00,"Small steps, big progress! What are you working on this week? #Growth #Community",350,16,11
+POST089,X,Video,2026-08-26 19:15:00,Simple reminder: consistency beats waiting for perfect. #Motivation,354,23,24
+POST090,LinkedIn,Text,2026-03-26 09:45:00,"A practical lesson from our latest project: start with the problem, then test the solution. #Innovation #Work",92,2,2
+POST091,LinkedIn,Image,2026-09-16 20:45:00,Teamwork turns good ideas into meaningful outcomes. What makes collaboration effective? #Teamwork #Leadership,456,32,10
+POST092,X,Image,2026-07-09 09:00:00,Simple reminder: consistency beats waiting for perfect. #Motivation,660,39,23
+POST093,LinkedIn,Image,2026-08-27 14:00:00,What is one lesson you wish you had learned earlier in your career? #CareerAdvice #Discussion,587,56,45
+POST094,Instagram,Carousel,2026-09-02 11:00:00,A little inspiration for your day ✨ Save this for later! #Motivation #DailyIdeas,2034,175,43
+POST095,LinkedIn,Image,2026-03-19 11:45:00,What is one lesson you wish you had learned earlier in your career? #CareerAdvice #Discussion,420,23,4
+POST096,X,Text,2026-07-22 12:15:00,Simple reminder: consistency beats waiting for perfect. #Motivation,354,7,23
+POST097,X,Video,2026-04-24 18:00:00,A small change can make a big difference. Agree? #DailyThoughts,192,9,9
+POST098,Instagram,Video,2026-09-01 10:45:00,A moment worth sharing 😊 What should we explore next? #Moments #Community,679,61,30
+POST099,Instagram,Text,2026-02-25 11:30:00,The details make the difference. Double tap if you agree! #Design #Quality,1105,36,85
+POST100,LinkedIn,Carousel,2026-03-07 10:15:00,"A practical lesson from our latest project: start with the problem, then test the solution. #Innovation #Work",260,15,5
