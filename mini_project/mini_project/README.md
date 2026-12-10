@@ -53,4 +53,4 @@ Refer to test-log.md.
 
 ## 9. Deployment
 
-Live application link:https://nzcjrceqz3hpmxtlw4dpwj.streamlit.app/
+Live application link : https://nzcjrceqz3hpmxtlw4dpwj.streamlit.app/
